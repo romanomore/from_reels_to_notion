@@ -3,6 +3,16 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Secrets
+secrets/
+*_token*
+*_key*
+*.key
+*.pem
+
+# Keep example files
+!.env.example
+
 # C extensions
 *.so
 
@@ -216,3 +226,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
