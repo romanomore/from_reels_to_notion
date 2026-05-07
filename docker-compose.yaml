@@ -1,10 +1,13 @@
-version: "3.9"
-
 services:
-  bot:
+  reels_bot:
     build: .
+    container_name: reels_bot
     restart: unless-stopped
-    env_file: .env
-    
-    # ports:
-    #   - "8080:8080"
+    env_file:
+      - .env
+    networks:
+      - infrastructure_default
+
+networks:
+  infrastructure_default:
+    external: true
